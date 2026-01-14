@@ -1,3 +1,6 @@
+data/processed/*.pkl
+data/processed/*.joblib
+
 # Python
 __pycache__/
 *.py[cod]
